@@ -1,0 +1,63 @@
+
+using System;
+
+class Program
+{
+
+    static void Main(string[] args)
+    {
+
+        calculator();
+
+    }
+
+
+
+
+
+
+
+    static void calculator()
+    {
+        string toplam, cikarma, carpma, bolme, islem;
+        toplam = "+";
+        cikarma = "-";
+        carpma = "*";
+        bolme = "/";
+
+
+
+        int sayi1, sayi2, sayi3;
+
+        Console.WriteLine("sayı gir");
+        sayi1 = Convert.ToInt32(Console.ReadLine());
+
+        Console.WriteLine("islem sec");
+        islem = Console.ReadLine();
+
+        Console.WriteLine("sayı gir");
+        sayi2 = Convert.ToInt32(Console.ReadLine());
+
+        switch (islem)
+        {
+            case "+":
+                Console.WriteLine(sayi1 + sayi2);
+                break;
+            case "-":
+                Console.WriteLine(sayi1 - sayi2);
+                break;
+            case "*":
+                Console.WriteLine(sayi1 * sayi2);
+                break;
+            case "/":
+                Console.WriteLine(sayi1 / sayi2);
+                break;
+
+
+
+        }
+
+
+
+    }
+}
